@@ -1,0 +1,30 @@
+{
+	"name": "obsidian-ai-diary-mentor",
+	"version": "1.0.0",
+	"description": "AI Diary Mentor plugin for Obsidian - guided journaling with AI",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+	},
+	"keywords": [
+		"obsidian",
+		"diary",
+		"ai",
+		"journal",
+		"mentor"
+	],
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^16.11.6",
+		"@types/sql.js": "^1.4.9",
+		"esbuild": "0.25.5",
+		"tslib": "2.4.0",
+		"typescript": "^5.8.3"
+	},
+	"dependencies": {
+		"obsidian": "latest",
+		"sql.js": "^1.14.1"
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"id": "ai-diary-mentor",
+	"name": "AI Diary Mentor",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "AI-guided diary writing with structured templates, mentor personas, and writing style customization.",
+	"author": "AI Diary Mentor",
+	"isDesktopOnly": false
+}
