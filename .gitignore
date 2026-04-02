@@ -15,3 +15,12 @@ Thumbs.db
 # Env
 .env
 .gitnexus
+
+# 提示词
+*.md
+!README.md
+
+# agent
+.claude/
+.gitnexus/
+.sisphus/
